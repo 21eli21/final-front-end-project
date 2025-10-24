@@ -1,0 +1,60 @@
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+html {
+    width: 80%;
+    margin: auto;
+    margin-top: 20px;
+}
+#results {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    background-color:black;
+    justify-content: center;
+}
+#results img {
+    width: 200px;
+    height: 200px;
+}
+
+.data-info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border: 1px solid blue;
+    width: 250px;
+    text-align: center;
+    padding: 20px;
+    justify-content: space-between;
+}
+
+.data-info:hover {
+    background-color: blue;
+    color: white;
+}
+
+.form {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+.form input {
+    width: 40%;
+}
+
+@media (max-width: 988px) {
+    .data-info {
+        width: 48%;
+    }
+}
+
+@media (max-width: 625px) {
+    .data-info {
+        width: 100%;
+    }
+}
